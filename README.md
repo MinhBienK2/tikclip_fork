@@ -29,6 +29,27 @@ brew install node python@3.12 ffmpeg
 # uv: curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
+### Ubuntu / Debian
+
+```bash
+sudo apt update
+sudo apt install -y build-essential curl wget file libssl-dev libgtk-3-dev libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev nodejs npm python3 python3-pip ffmpeg
+# Rust: curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+# uv: curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+### Windows
+
+```powershell
+# Cài đặt Node.js, Rust, Python, FFmpeg via winget
+winget install OpenJS.NodeJS
+winget install rustup-init
+winget install Python.Python.3.12
+winget install ffmpeg
+# LƯU Ý: Phải cài đặt "Desktop development with C++" từ Visual Studio Installer
+```
+
+
 ### Kiểm tra nhanh
 
 ```bash
